@@ -1,0 +1,33 @@
+=  "_ga" prameter when you use GA in you web site
+
+GA 가 들어간 사이트에서 외부 페이지로 빠지는 링크에 이벤트 태깅을 적용할시 링크에 _ga 파라미터가 들어가는 이슈가 발생한다.
+해당 URL에서 파라미터만 제외하기 위해서는 아래 사이트에 기재되어 있는 방법을 써야 한다.
+
+  <script type="text/javascript" src="/js/uri.js"></script>
+  <script type="text/javascript">
+  $(window).load(function() {
+  	if (window.location.href.indexOf("_ga")!= -1){
+   	url = window.location.href.indexOf("_ga")!= -1 ? URI(window.location.href).removeSearch("_ga") :   window.location.href.indexOf("utm_source")!= -1?  URI(window.location.href).removeSearch("utm_source").removeSearch("utm_medium").removeSearch("utm_term").removeSearch("utm  _content").removeSearch("utm_campaign"):window.location.href;            
+   	history.replaceState("state", "", url);
+  	}
+  });
+  </script>
+
+참조: http://brianshim.com/webtricks/cross-domain-analytics-without-query-string/
+
+=  이벤트 태깅시 _ga값이 다운로드 링크에 박히는 경우
+
+  <script type="text/javascript">
+    $(document).ready(function(){
+      $(".btn_area a")[0].href = $(".btn_area a")[0].href.split('?')[0];
+    });
+    function getDownloadFile(url){
+    location.href = url;
+  }
+  </script>
+
+  <p class="btn_area mb50">
+  <a href="#none" class="btn_blue_m" onclick="ga('send', 'event', 'PC_다운로드','다운로드 경로',   $(this).text()); getDownloadFile('http://cdn.test.com/test.exe');">
+  다운로드 경로</a></p>
+
+

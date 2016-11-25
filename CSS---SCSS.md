@@ -1,27 +1,3 @@
-<ul>
-  <li>
-    <ac:link ac:anchor="SCSS 기본환경"/>
-    <ul>
-      <li>
-        <ac:link ac:anchor="루비설치"/>
-      </li>
-      <li>
-        <ac:link ac:anchor="SASS설치"/>
-      </li>
-      <li>
-        <ac:link ac:anchor="Compass(SASS 플러그인) 설치"/>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <ac:link ac:anchor="컴파일 방법"/>
-  </li>
-  <li>
-    <ac:link ac:anchor="CSS / SCSS 구조"/>
-  </li>
-</ul>
-<hr/>
-<p> </p>
 <h1>
   <strong>SCSS 기본환경</strong>
 </h1>

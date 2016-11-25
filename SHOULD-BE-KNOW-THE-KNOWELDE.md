@@ -1,3 +1,12 @@
+**UI개발가이드**
+http://naradesign.net/wp/2009/09/07/1040/
+
+**CSS converting to SCSS**
+http://sebastianpontow.de/css2compass/
+
+**Can I USE "something"?**
+http://caniuse.com/
+
 **Google Chrome (browser) CSS Hack**
 
 http://mynthon.net/howto/webdev/css-hacks-for-google-chrome.html

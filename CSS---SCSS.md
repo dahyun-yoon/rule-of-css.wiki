@@ -2,6 +2,7 @@
   <strong>SCSS 기본환경</strong>
 </h1>
 <p>Ruby</p>
+루비 설치 되지 않을 때 명령어: gem source -a http://rubygems.org/
 <h2>
   <strong>루비설치</strong>
 </h2>

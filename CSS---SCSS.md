@@ -1,4 +1,13 @@
+
+
+
 오류대처법
+invalid cp949 character에러 발생시
+
+> ass --watch **-E UTF-8** common.sass:common.css
+http://mytory.net/archives/9653
+
+
 'Run with -trace to see the full backtrace'발생시 
 
 First you need to install the Ruby DevKit from here http://rubyinstaller.org/downloads/ (left hand side, towards the bottom, pick the one for X64 bit). Installing is a little confusing, but this site helped a lot http://rubyonwindowsguides.github.io/book/ch02-04.html.

@@ -1,3 +1,18 @@
+오류대처법
+'Run with -trace to see the full backtrace'발생시 
+
+First you need to install the Ruby DevKit from here http://rubyinstaller.org/downloads/ (left hand side, towards the bottom, pick the one for X64 bit). Installing is a little confusing, but this site helped a lot http://rubyonwindowsguides.github.io/book/ch02-04.html.
+
+Execute the instructions for both the "init" and the "install" files. Inside the devkit dir, run:
+> $ ruby dk.rb init
+
+> $ ruby dk.rb install
+
+다운로드 링크
+http://stackoverflow.com/questions/22730098/loaderror-on-line-55-of-c-cannot-load-such-file-wdm-run-with-trace-to
+
+
+
 <h1>
   <strong>SCSS 기본환경</strong>
 </h1>
